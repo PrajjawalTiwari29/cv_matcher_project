@@ -1,0 +1,7 @@
+/venv/
+**/__pycache__/
+*.pyc
+.env
+cv_matcher.db
+.env
+**/*.pyc
